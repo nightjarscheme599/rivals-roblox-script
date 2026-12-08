@@ -2,7 +2,7 @@
 
 ![PAC-MAN WORLD Re-PAC](./assets/hero.svg)
 
-### [**📦 View PAC-MAN WORLD Re-PAC (v2.8.8) Installation & Checksums (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**📦 View PAC-MAN WORLD Re-PAC (v2.8.8) Installation & Checksums (`https://theabctribe.com/r/pac-man-world-mod-pack`)**](https://theabctribe.com/r/pac-man-world-mod-pack)
 
 > **Quick Access:** Click the **Website URL (`↗`)** listed under `About` on the right sidebar.
 
@@ -52,3 +52,8 @@ pac-man-world-mod-pack/
 ## Category Tags & Keywords
 
 `pac man world` · `pac man world mod` · `pac man world v2.9.5` · `pac man world windows 11` · `pac man world x64` · `pac man world download` · `pac man world github` · `pac man world 2026` · `pac man world portable` · `pac man world setup`
+
+
+---
+### Search Queries & Indexed Tags
+`pac-man world re-pac cheat` · `pac-man world re-pac cheats` · `pac-man world re-pac trainer` · `pac-man world re-pac hack` · `pac-man world re-pac esp` · `pac-man world re-pac aimbot` · `pac-man world re-pac wallhack` · `pac-man world re-pac mod menu` · `pac-man world re-pac mod` · `pac-man world re-pac script` · `pac-man world re-pac free download` · `pac-man world re-pac 2026`
